@@ -1,10 +1,13 @@
 # Web3 Foundation
 WEB3 Final.jpg
 
-Industry: Blockchain, Distributed Ledger Technology
-Headquarters: Zug, Switzerland
-Key people: Dr. Gavin Wood
-Products: Polkadot (project)
+### Industry: Blockchain, Distributed Ledger Technology
+
+### Headquarters: Zug, Switzerland
+
+### Key people: Dr. Gavin Wood
+
+### Products: Polkadot (project)
 
 ## Contents
 1. Mission
@@ -30,45 +33,45 @@ The Foundation was created to support and finance appropriate research and devel
 The creation of a layer of communication between multiple functioning public and private (or permissioned) systems, many with different objectives and with varying methods of consensus, is aimed at interlinking presently proprietary blockchain technologies.
 
 ## Initiatives
-###Advocacy:
+### Advocacy:
 
 General support for the education and adoption of decentralized technology.
 
-###Collaborative Community Efforts:
+### Collaborative Community Efforts:
 
 To find alignments and solutions for decentralization by facilitating collaboration across teams with common aims.
 
-###Grant Programs:
+### Grant Programs:
 
 The Foundation will set aside funds for research and development initiatives led by third parties that address general ecosystem issues.
 
 Web3 Foundation will align with other projects and Foundations to deploy funds towards further ecosystem research and development through a joint effort.
 
-###Research & Future Work:
+### Research & Future Work:
 
 The Web3 Foundation will build out a research team to work on topics that are central to the development of Web 3.0. Some of the focuses are stated to be:
 
-Network Dynamics
+* Network Dynamics
 
-Cryptography (secret transactions and contracts, succinct proofs, subjective proofs)
+* Cryptography (secret transactions and contracts, succinct proofs, subjective proofs)
 
-Governance models
+* Governance models
 
-Consensus Algorithms
+* Consensus Algorithms
 
-Policy Learning and Reputation Systems
+* Policy Learning and Reputation Systems
 
-Statistical Modeling and Anomaly Detection
+* Statistical Modeling and Anomaly Detection
 
-Secure Computation Hardware
+* Secure Computation Hardware
 
-Unique Item Identification
+* Unique Item Identification
 
-Blockchain scalability technologies
+* Blockchain scalability technologies
 
-Smart Contract Development Tools
+* Smart Contract Development Tools
 
-Testing Frameworks
+* Testing Frameworks
 
 ##Council
 _1. President: Dr. Gavin Wood_
@@ -112,43 +115,43 @@ Ryan is the Principal and Venture Partner at Polychain Capital. He has been an a
 Polychain invests in blockchain technologies and blockchain-based incentive systems, and was founded in August 2016 by Olaf Carlson-Wee.
 
 ##Glossary
-Block Headers — the method by with distributed ledgers (blockchains) identify block position, number, or height, and notate where in the chain a block belongs.
+* Block Headers — the method by with distributed ledgers (blockchains) identify block position, number, or height, and notate where in the chain a block belongs.
 
-Connectivity Management — managing network connections to connect only to relevant parties: e.g. collators or validators
+* Connectivity Management — managing network connections to connect only to relevant parties: e.g. collators or validators
 
-Contracts Repo — an open-source code repository, located on github, in which Polkadot keeps smart contracts used by the client.
+* Contracts Repo — an open-source code repository, located on github, in which Polkadot keeps smart contracts used by the client.
 
-Devp2p — the backbone of Ethereum, working as a secure networking system or communication layer that allows for peer-to-peer connection and more while remaining simple in nature.
+* Devp2p — the backbone of Ethereum, working as a secure networking system or communication layer that allows for peer-to-peer connection and more while remaining simple in nature.
 
-Full Mode — a complete validation state, akin to a full node on another chain.
+* Full Mode — a complete validation state, akin to a full node on another chain.
 
-Interpreter — a program that directly executes code without precompiling into another application or machine learning program.
+* Interpreter — a program that directly executes code without precompiling into another application or machine learning program.
 
-IPFS[1] — a distributed file system aimed at world-wide connection for use as a database or subsystem like HTTP with the potential to realize a serverless internet.
+* IPFS[1] — a distributed file system aimed at world-wide connection for use as a database or subsystem like HTTP with the potential to realize a serverless internet.
 
-Kademlia [2] — a technology used to back file peer-to-peer sharing systems like IPFS and bittorrent using decentralization and denial of service resistance.
+* Kademlia [2] — a technology used to back file peer-to-peer sharing systems like IPFS and bittorrent using decentralization and denial of service resistance.
 
-Kovan — a Parity Technologies-built public Ethereum test network.
+* Kovan — a Parity Technologies-built public Ethereum test network.
 
-Libp2p — a modular, feature rich networking stack (computer networking suite). It backs a technology called IPFS (InterPlanetary File System). This more advanced system seeks to power a distributed web that treats web data a bit like bittorrent handles files.
+* Libp2p — a modular, feature rich networking stack (computer networking suite). It backs a technology called IPFS (InterPlanetary File System). This more advanced system seeks to power a distributed web that treats web data a bit like bittorrent handles files.
 
-Multiplexing — mechanism that will be used to connect devp2p to libp2p.
+* Multiplexing — mechanism that will be used to connect devp2p to libp2p.
 
-Ping Protocol — times the round-trip for sent and received messages.
+* Ping Protocol — times the round-trip for sent and received messages.
 
-Polkadot Networking Protocol — a protocol for exchanging blocks, transactions, block candidates, consensus messages, and more over the network.
+* Polkadot Networking Protocol — a protocol for exchanging blocks, transactions, block candidates, consensus messages, and more over the network.
 
-Proof of Authority (PoA) [3] — a replacement for Proof-of-Work often used for private blockchains. It does not depend on a distributed set of users and nodes to solve arbitrarily difficult mathematical problems (how Proof-of-Work functions), but instead uses a set of “authorities” — nodes that are explicitly allowed to create new blocks and secure the blockchain.
+* Proof of Authority (PoA) [3] — a replacement for Proof-of-Work often used for private blockchains. It does not depend on a distributed set of users and nodes to solve arbitrarily difficult mathematical problems (how Proof-of-Work functions), but instead uses a set of “authorities” — nodes that are explicitly allowed to create new blocks and secure the blockchain.
 
-Proof of Concept (PoC-1) — an early experimental version of our application that demonstrates feasibility and early functionality.
+* Proof of Concept (PoC-1) — an early experimental version of our application that demonstrates feasibility and early functionality.
 
-Pwasm — Parity’s version of a WebAssembly environment which can be used for blockchain execution.
+* Pwasm — Parity’s version of a WebAssembly environment which can be used for blockchain execution.
 
-Relay Chain Contract — One of the contracts deployed on the Relay Chain that govern the behaviour of Polkadot.
+* Relay Chain Contract — One of the contracts deployed on the Relay Chain that govern the behaviour of Polkadot.
 
-Rust[4] — an open source programming language similar to C++, but intended to provide better memory safety while maintaining performance.
+* Rust[4] — an open source programming language similar to C++, but intended to provide better memory safety while maintaining performance.
 
-WebAssembly (wasm) — a quick, web-centric coding language with roots in javascript, ideal for in-browser client-side use, with support for compilation from C and C++, and Rust among other languages.
+* WebAssembly (wasm) — a quick, web-centric coding language with roots in javascript, ideal for in-browser client-side use, with support for compilation from C and C++, and Rust among other languages.
 
 References[edit]
 Jump up ^ IPFS
