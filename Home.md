@@ -1,13 +1,13 @@
 # Web3 Foundation
-WEB3 Final.jpg
+![Web3 Foundation Logo](https://i.imgur.com/ggflY3t.png)
 
-### Industry: Blockchain, Distributed Ledger Technology
+_Industry: Blockchain, Distributed Ledger Technology_
 
-### Headquarters: Zug, Switzerland
+_Headquarters: Zug, Switzerland_
 
-### Key people: Dr. Gavin Wood
+_Key people: Dr. Gavin Wood_
 
-### Products: Polkadot (project)
+_Products: Polkadot (project)_
 
 ## Contents
 1. Mission
@@ -73,7 +73,8 @@ The Web3 Foundation will build out a research team to work on topics that are ce
 
 * Testing Frameworks
 
-##Council
+## Council
+
 _1. President: Dr. Gavin Wood_
 
 Dr. Wood is the co-founder and current director of Parity Technologies Ltd. He has designed state-of-­the-art analysis tools and programming languages, as well as co­-founded several technology start­ups. Dr. Wood has presented to numerous audiences around the world from keynotes at regional technology conferences to musings on the future of legal systems at Harvard. He holds a PhD in Computer Science from the University of York.
@@ -98,7 +99,7 @@ With a realization that public chains are driven primarily by functionality, and
 
 Peter became discovered this space through an interest in machine learning and developing protocols beyond Bitcoin’s functionality, and in his current role with the Web3 Foundation, Peter aims to help to create an environment in which partner organisations with the right talent and purpose are have their efforts supported, and the Web 3.0 ecosystem as a whole can develop and flourish.
 
-###Council Members
+### Council Members
 
 _1. Reto Trinkler_
 
@@ -114,7 +115,7 @@ Ryan is the Principal and Venture Partner at Polychain Capital. He has been an a
 
 Polychain invests in blockchain technologies and blockchain-based incentive systems, and was founded in August 2016 by Olaf Carlson-Wee.
 
-##Glossary
+## Glossary
 * Block Headers — the method by with distributed ledgers (blockchains) identify block position, number, or height, and notate where in the chain a block belongs.
 
 * Connectivity Management — managing network connections to connect only to relevant parties: e.g. collators or validators
