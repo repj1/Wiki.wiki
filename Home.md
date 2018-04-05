@@ -1,3 +1,14 @@
+# Web3 Foundation
+
+## Contents
+1. Mission
+2. Function
+3. Initiatives
+4. Council
+5. Glossary
+6. References
+7. Web3 Foundation (Non-Profit Organization)
+
 ## Mission
 WEB3 is the vision of the serverless internet and the decentralised web; an internet where users are in control of their own data and identity.
 
