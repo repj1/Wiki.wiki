@@ -145,14 +145,8 @@ Polychain invests in blockchain technologies and blockchain-based incentive syst
 
 * WebAssembly (wasm) — a quick, web-centric coding language with roots in javascript, ideal for in-browser client-side use, with support for compilation from C and C++, and Rust among other languages.
 
-References[edit]
-Jump up ^ IPFS
-Jump up ^ Kademlia
-Jump up ^ https://github.com/paritytech/parity/wiki/Proof-of-Authority-Chains
-Jump up ^ Rust (programming language)
-Web3 Foundation (Non-Profit Organization)[edit]
-Retrieved from "https://en.wikipedia.org/w/index.php?title=Draft:Web3_Foundation&oldid=816414711"
-Categories:
-AfC submissions by date/20 December 2017
-Hidden categories:
-AfC submissions declined as an advertisement
+## References
+^ IPFS
+^ Kademlia
+^ https://github.com/paritytech/parity/wiki/Proof-of-Authority-Chains
+^ Rust (programming language)
