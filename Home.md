@@ -1,24 +1,26 @@
-Web3 Foundation
+# Web3 Foundation
 WEB3 Final.jpg
-Industry	Blockchain, Distributed Ledger Technology
-Headquarters	Zug, Switzerland
-Key people
-Dr. Gavin Wood
-Products	Polkadot (project)
-Contents
-1 Mission
-2 Function
-3 Initiatives
-4 Council
-5 Glossary
-6 References
-7 Web3 Foundation (Non-Profit Organization)
-Mission[edit]
+
+Industry: Blockchain, Distributed Ledger Technology
+Headquarters: Zug, Switzerland
+Key people: Dr. Gavin Wood
+Products: Polkadot (project)
+
+## Contents
+1. Mission
+2. Function
+3. Initiatives
+4. Council
+5. Glossary
+6. References
+7. Web3 Foundation (Non-Profit Organization)
+
+## Mission
 WEB3 is the vision of the serverless internet and the decentralised web; an internet where users are in control of their own data and identity.
 
 The Web3 Foundation, based in Zug, Switzerland, nurtures and stewards technologies and applications in the fields of decentralised web software protocols, particularly those which utilize modern cryptographic methods to safeguard decentralisation, to the benefit and for the stability of the Web3 ecosystem.
 
-Function[edit]
+## Function
 A dominating, but not exclusive focus for the Web3 Foundation is set on the research, development, deployment and maintenance of the "Web 3.0" technologies. Much of this is comprised by the "Polkadot (project)" multi-chain protocol, the "Webchain” smart contract platform, and the "Shh" messaging protocols.
 
 The Web3 Foundation identifies these technologies and their varying related products and middleware, as well as the advocacy, education, developer-adoption, and base-layer/demonstration application relating to this protocol set as their primary objectives.
@@ -27,22 +29,22 @@ The Foundation was created to support and finance appropriate research and devel
 
 The creation of a layer of communication between multiple functioning public and private (or permissioned) systems, many with different objectives and with varying methods of consensus, is aimed at interlinking presently proprietary blockchain technologies.
 
-Initiatives[edit]
-Advocacy:
+## Initiatives
+###Advocacy:
 
 General support for the education and adoption of decentralized technology.
 
-Collaborative Community Efforts:
+###Collaborative Community Efforts:
 
 To find alignments and solutions for decentralization by facilitating collaboration across teams with common aims.
 
-Grant Programs:
+###Grant Programs:
 
 The Foundation will set aside funds for research and development initiatives led by third parties that address general ecosystem issues.
 
 Web3 Foundation will align with other projects and Foundations to deploy funds towards further ecosystem research and development through a joint effort.
 
-Research & Future Work:
+###Research & Future Work:
 
 The Web3 Foundation will build out a research team to work on topics that are central to the development of Web 3.0. Some of the focuses are stated to be:
 
@@ -68,26 +70,20 @@ Smart Contract Development Tools
 
 Testing Frameworks
 
-Council[edit]
-President
-
-Dr. Gavin Wood
+##Council
+_1. President: Dr. Gavin Wood_
 
 Dr. Wood is the co-founder and current director of Parity Technologies Ltd. He has designed state-of-­the-art analysis tools and programming languages, as well as co­-founded several technology start­ups. Dr. Wood has presented to numerous audiences around the world from keynotes at regional technology conferences to musings on the future of legal systems at Harvard. He holds a PhD in Computer Science from the University of York.
 
 Previously, he was the Chief Technology Officer and co­-founder of the Ethereum Project. He is the co-designer of the Ethereum Protocol, author of its formal specification, and created and wrote the first functional Ethereum implementation. Dr. Wood designed and stewarded the Solidity language, was the project chief of the IDE, and designed and implemented the Whisper protocol.
 
-Vice President
-
-Dr. Aeron Buchanan
+_2. Vice President: Dr. Aeron Buchanan_
 
 Dr. Aeron Buchanan has been involved with the Web 3.0 vision since its inception, joining the Ethereum project as a mathematical modeller in 2014 and going on to be Head of European Operations and Regulatory Compliance. He received his doctorate from the Robotics Department of Oxford University in the field of Computer Vision after working as algorithm designer for the special effects industry, and read Engineering and Computer Science for his undergraduate degree.
 
 He has designed algorithms for UAVs, started tech companies building light-show controllers and blockchain technology, and acted as a consultant to economics and ecological research laboratories. He is currently an advisor to several important blockchain projects aiming to continue the advancements in consensus platform technology and more readily bring the benefits to society and the economy.
 
-Executive Director
-
-Peter Czaban
+_3. Executive Director: Peter Czaban_
 
 Peter oversees a team in Zug and abroad tasked with building out the interconnected web for use by permissioned and permissionless ledgers. He and the Web3 Foundation staff support the development of next generation distributed technologies through partner projects.
 
@@ -99,9 +95,9 @@ With a realization that public chains are driven primarily by functionality, and
 
 Peter became discovered this space through an interest in machine learning and developing protocols beyond Bitcoin’s functionality, and in his current role with the Web3 Foundation, Peter aims to help to create an environment in which partner organisations with the right talent and purpose are have their efforts supported, and the Web 3.0 ecosystem as a whole can develop and flourish.
 
-Council Members
+###Council Members
 
-Reto Trinkler
+_1. Reto Trinkler_
 
 Reto Trinkler is the Chairman and Co-Founder of Melonport AG; blockchain software that seeks to enable participants to set up, manage and invest in technology regulated digital investment funds.
 
@@ -109,13 +105,13 @@ With a background in mathematics from ETH Zurich, he has been developing Ethereu
 
 He also serves as advisor to the trade association MAMA, the Multichain Asset Management Association.
 
-Ryan Zurrer (Polychain Capital)
+_2. Ryan Zurrer (Polychain Capital)_
 
 Ryan is the Principal and Venture Partner at Polychain Capital. He has been an active investor and miner in the blockchain ecosystem since 2012. For five years, Ryan was the CEO of Brazilian renewables firm 958MW portfolio. Prior to that, Ryan worked in investment banking focused on financial technology.
 
 Polychain invests in blockchain technologies and blockchain-based incentive systems, and was founded in August 2016 by Olaf Carlson-Wee.
 
-Glossary[edit]
+##Glossary
 Block Headers — the method by with distributed ledgers (blockchains) identify block position, number, or height, and notate where in the chain a block belongs.
 
 Connectivity Management — managing network connections to connect only to relevant parties: e.g. collators or validators
