@@ -1,4 +1,4 @@
-# Web3 Foundation Glossary
+# Glossary
 
 * API — a set of tools for building software that includes rules for how said software should act.
 
