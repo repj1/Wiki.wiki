@@ -5,9 +5,8 @@
 2. Function
 3. Initiatives
 4. Council
-5. Glossary
-6. References
-7. Web3 Foundation (Non-Profit Organization)
+5. References
+6. Web3 Foundation (Non-Profit Organization)
 
 ## Mission
 WEB3 is the vision of the serverless internet and the decentralised web; an internet where users are in control of their own data and identity.
@@ -105,51 +104,3 @@ _2. Ryan Zurrer (Polychain Capital)_
 Ryan is the Principal and Venture Partner at Polychain Capital. He has been an active investor and miner in the blockchain ecosystem since 2012. For five years, Ryan was the CEO of Brazilian renewables firm 958MW portfolio. Prior to that, Ryan worked in investment banking focused on financial technology.
 
 Polychain invests in blockchain technologies and blockchain-based incentive systems, and was founded in August 2016 by Olaf Carlson-Wee.
-
-## Glossary
-* Block Headers — the method by with distributed ledgers (blockchains) identify block position, number, or height, and notate where in the chain a block belongs.
-
-* Connectivity Management — managing network connections to connect only to relevant parties: e.g. collators or validators
-
-* Contracts Repo — an open-source code repository, located on github, in which Polkadot keeps smart contracts used by the client.
-
-* Devp2p — the backbone of Ethereum, working as a secure networking system or communication layer that allows for peer-to-peer connection and more while remaining simple in nature.
-
-* Full Mode — a complete validation state, akin to a full node on another chain.
-
-* Interpreter — a program that directly executes code without precompiling into another application or machine learning program.
-
-* IPFS[1] — a distributed file system aimed at world-wide connection for use as a database or subsystem like HTTP with the potential to realize a serverless internet.
-
-* Kademlia [2] — a technology used to back file peer-to-peer sharing systems like IPFS and bittorrent using decentralization and denial of service resistance.
-
-* Kovan — a Parity Technologies-built public Ethereum test network.
-
-* Libp2p — a modular, feature rich networking stack (computer networking suite). It backs a technology called IPFS (InterPlanetary File System). This more advanced system seeks to power a distributed web that treats web data a bit like bittorrent handles files.
-
-* Multiplexing — mechanism that will be used to connect devp2p to libp2p.
-
-* Ping Protocol — times the round-trip for sent and received messages.
-
-* Polkadot Networking Protocol — a protocol for exchanging blocks, transactions, block candidates, consensus messages, and more over the network.
-
-* Proof of Authority (PoA) [3] — a replacement for Proof-of-Work often used for private blockchains. It does not depend on a distributed set of users and nodes to solve arbitrarily difficult mathematical problems (how Proof-of-Work functions), but instead uses a set of “authorities” — nodes that are explicitly allowed to create new blocks and secure the blockchain.
-
-* Proof of Concept (PoC-1) — an early experimental version of our application that demonstrates feasibility and early functionality.
-
-* Pwasm — Parity’s version of a WebAssembly environment which can be used for blockchain execution.
-
-* Relay Chain Contract — One of the contracts deployed on the Relay Chain that govern the behaviour of Polkadot.
-
-* Rust[4] — an open source programming language similar to C++, but intended to provide better memory safety while maintaining performance.
-
-* WebAssembly (wasm) — a quick, web-centric coding language with roots in javascript, ideal for in-browser client-side use, with support for compilation from C and C++, and Rust among other languages.
-
-## References
-^ IPFS
-
-^ Kademlia
-
-^ https://github.com/paritytech/parity/wiki/Proof-of-Authority-Chains
-
-^ Rust (programming language)
